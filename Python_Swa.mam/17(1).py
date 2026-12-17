@@ -1,0 +1,25 @@
+# #assignment question 
+# 1. extract total_bill and tip as NumPy arrays.
+# 2. Detect missing values in tip and total_bill
+# 3. Fill missing tip with te median
+# 4. Rank customers by tip percentage.
+# 5. scatter plot : total pill vs tip .
+
+    #import required libraries
+import numpy as np
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+#load the tip dataset
+tips = sns.load_dataset('tips')
+
+
+#1. Extract total_bill and tip as Numpy arrays.
+total_bill_np = tips['total_bill'].to_numpy()
+
+tip_np = tips['tip'].to_numpy()
+
+print("NumPy Array - total_bill;\n", total_bill_np[:10])
+
+print("NumPy Array - tip: \n", tip_np[:10])

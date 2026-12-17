@@ -13,3 +13,10 @@ import seaborn as sns
 
 df = sns.load_dataset("car_crashes")
 df.head()
+
+#1. Create a NumPy array of total crashes from the dataset
+total_crashes_arr = df["total"].to_numpy()
+
+print("Type:", type(total_crashes_arr))
+print("Shape:", total_crashes_arr.shape)
+print(total_crashes_arr[:10])

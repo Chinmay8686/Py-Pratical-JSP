@@ -41,3 +41,11 @@ print(re.findall(r' [A-Z]', text))
 print(re.findall(r' [0-9]', text))
 
 print(re.findall (r' [A-Za-z]+', text))
+
+# 5. Grouping and alternation
+
+text = "I like Python and Java"
+
+pattern = r"Python | Java"
+
+print(re.findall (pattern, text))

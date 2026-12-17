@@ -26,3 +26,11 @@ alcohol_series = df["alcohol"]
 
 print("Type:", type(alcohol_series))
 alcohol_series.head()
+
+#  3. Check for missing values and fill missing entries in not_distracted using the column mean.
+print("Missing values per column:\n", df.isna().sum())
+
+mean_val = df["not_distracted"].mean()
+df["not_distracted"] = df["not_distracted"].fillna(mean_val)
+
+print("\nRemaining missing in 'not_distracted':", df["not_distracted"].isna().sum())

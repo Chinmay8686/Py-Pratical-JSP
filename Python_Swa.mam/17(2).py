@@ -20,3 +20,9 @@ total_crashes_arr = df["total"].to_numpy()
 print("Type:", type(total_crashes_arr))
 print("Shape:", total_crashes_arr.shape)
 print(total_crashes_arr[:10])
+
+# 2. Create a Series for alcohol-related crashes (alcohol).
+alcohol_series = df["alcohol"]
+
+print("Type:", type(alcohol_series))
+alcohol_series.head()

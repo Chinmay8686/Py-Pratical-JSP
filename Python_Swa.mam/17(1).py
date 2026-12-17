@@ -51,3 +51,19 @@ tips['tip_rank'] = tips['tip_percent'].rank(ascending=False)
 print("\nTop 5 ranked customers by tip percentage:")
 
 print(tips[['total_bill', 'tip', 'tip_percent', 'tip_rank']].head())
+
+# 5. scatter plot : total pill vs tip .
+
+plt.figure(figsize=(8, 6))
+
+plt.scatter (tips['total_bill'], tips['tip'])
+
+plt.xlabel('Total Bill ($)')
+
+plt.ylabel('Tip ($)')
+
+plt.title('Scatter Plot: Total Bill vs Tip')
+
+plt.grid(True)
+
+plt.show()

@@ -41,3 +41,24 @@ above_median_df = df.loc[df["speeding"] > speeding_median, ["abbrev", "speeding"
 
 print(f"Speeding median: {speeding_median:.2f} | Matching states: {len(above_median_df)}")
 above_median_df.head(10)
+
+#5 .Plot a scatter plot of alcohol vs speeding.
+fig, ax = plt.subplots(figsize=(8, 5))
+
+sns.scatterplot(
+    data=df,
+    x="alcohol",
+    y="speeding",
+    ax=ax,
+    color="#1f77b4",
+    edgecolor="black",
+    alpha=0.85,
+)
+
+ax.set_title("Alcohol-Related Crashes vs. Speeding Rate", fontsize=13)
+ax.set_xlabel("Alcohol")
+ax.set_ylabel("Speeding")
+ax.grid(True, linestyle="--", alpha=0.4)
+
+fig.tight_layout()
+plt.show()

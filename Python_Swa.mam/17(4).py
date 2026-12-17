@@ -15,3 +15,9 @@ text = "<p>Hello</p><p>World</p>"
 print(re.findall(r'<.*>', text))
 
 print(re.findall(r'<.*?>', text))
+
+#Technique 3: Case-insensitive matching
+
+text = "Python PYTHON python"
+
+print(re.findall (r'python', text, re. IGNORECASE))

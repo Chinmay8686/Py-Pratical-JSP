@@ -7,3 +7,11 @@ text = "cat category scatter bat"
 print(re.findall(r"\bcat\b", text))
 
 # This matches the complete word cat, not category or scatter.
+
+#Technique 2: Greedy and non-greedy matching
+
+text = "<p>Hello</p><p>World</p>"
+
+print(re.findall(r'<.*>', text))
+
+print(re.findall(r'<.*?>', text))

@@ -31,3 +31,13 @@ print(re.findall (r'a+', text))
 
 
 print(re.findall (r'a?', text))
+
+# 4. Character classes
+
+text = "Python123 Jaya456 C++"
+
+print(re.findall(r' [A-Z]', text))
+
+print(re.findall(r' [0-9]', text))
+
+print(re.findall (r' [A-Za-z]+', text))
